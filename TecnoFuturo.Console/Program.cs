@@ -32,7 +32,7 @@ class Program
         builder.Services.AddSingleton<ICicloFormativoRepository, CicloFormativoRepository>();
         builder.Services.AddSingleton<CentroServicio>();
         var host = builder.Build();
-
+        
         // 4. Ejecución
         var servicio = host.Services.GetRequiredService<CentroServicio>();
         servicio.Run();
