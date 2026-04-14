@@ -7,9 +7,7 @@ public static class Extensiones
 {
     public static void MostarInformacion(this Centro centro)
     {
-        System.Console.WriteLine($" -> Centro: {centro.Nombre} [{centro.CentroId}]");
-        System.Console.WriteLine($" -> Direccion: {centro.Direccion}");
-        System.Console.WriteLine($" -> Telefono: {centro.Telefono}");
+        System.Console.WriteLine(centro.ObtenerFicha());
     }
     
     public static void MostarInformacion(this CicloFormativo cicloFormativo)
@@ -48,9 +46,8 @@ public static class Extensiones
             System.Console.WriteLine(new string('-', 85));
             foreach (var modulo in modulos)
             {
-                System.Console.WriteLine($"CODIGO .: {modulo.ModuloId}");
-                System.Console.WriteLine($"NOMBRE .: {modulo.Nombre}");
-                System.Console.WriteLine($"HORAS ..: {modulo.Horas:N0}");
+                System.Console.WriteLine(modulo.ObtenerFicha());
+                System.Console.WriteLine(new string('-', 85));
                 if (modulo.ProfesorNif != null)
                 {
                     var profesor = profesorRepository.ObtenerProfesorPorNif(modulo.ProfesorNif);
@@ -78,9 +75,7 @@ public static class Extensiones
             System.Console.WriteLine(new string('-', 85));
             foreach (var profesor in profesores)
             {
-                System.Console.WriteLine($"NOMBRE: {profesor.Nombre}");
-                System.Console.WriteLine($"NIF   : {profesor.Nif}");
-                System.Console.WriteLine($"EMAIL : {profesor.Email}");
+                System.Console.WriteLine(profesor.ObtenerFicha());
                 System.Console.WriteLine(new string('-', 85));
             }
         }
@@ -102,10 +97,7 @@ public static class Extensiones
             System.Console.WriteLine(new string('-', 102));
             foreach (var alumno in alumnos)
             {
-                System.Console.WriteLine($"NIF ,,,,,,: {alumno.Nif}");
-                System.Console.WriteLine($"NOMBRE  ..: {alumno.Nombre}");
-                System.Console.WriteLine($"EMAIL ....: {alumno.Email}");
-                System.Console.WriteLine($"DIRECCION : {alumno.Direccion}");
+                System.Console.WriteLine(alumno.ObtenerFicha());
                 System.Console.WriteLine(new string('-', 102));
             }
 

@@ -1,9 +1,14 @@
-﻿namespace TecnoFuturo.Core.DTOs;
+﻿using TecnoFuturo.Core.Helpers;
 
-public record AlumnoDTO
+namespace TecnoFuturo.Core.DTOs;
+
+public record AlumnoDTO(string Nif, string Nombre, string Email, string Direccion, string Telefono, int CentroId, string CicloFormativoId) : IInfoDetallada
 {
-    public string Nif  { get; init; } = null;
-    public string Nombre { get; init; } = null;
-    public string? Email { get; init; }
-    public string? Direccion { get; init; }
+    public string ObtenerFicha()
+    {
+        return ($" -> Centro: {CentroId}\n" +
+                $" -> Ciclo: {CicloFormativoId}\n" +
+                $" -> Direccion: {Direccion}\n" +
+                $" -> Telefono: {Telefono}");
+    }
 }

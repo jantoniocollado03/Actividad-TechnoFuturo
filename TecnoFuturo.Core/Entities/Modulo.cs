@@ -15,7 +15,7 @@ public class Modulo : IInfoDetallada
         return ($" -> CicloId: {CicloFormativoId}\n "+
                 $" -> ModuloId: { ModuloId}\n "+
                 $" -> Nombre Ciclo: {Nombre}\n "+
-                $" -> Horas: {Horas}\n "+
+                $" -> Horas: {Horas:N0}\n "+
                 $" -> Profesor: {ProfesorNif}");
     }
 }
