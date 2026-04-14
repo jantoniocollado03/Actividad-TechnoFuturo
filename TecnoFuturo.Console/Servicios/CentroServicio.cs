@@ -340,7 +340,7 @@ public class CentroServicio
             {
                 Nif = Leer.Cadena("Introduzca el NIF:", true, @"^([0-9]{8}|[XYZxyz][0-9]{7})[a-zA-Z]$")!,
                 Nombre = Leer.Cadena("Introduzca el nombre:", true)!,
-                Direccíon = Leer.Cadena("Introduzca la dirección:", true)!,
+                Direccion = Leer.Cadena("Introduzca la dirección:", true)!,
                 Email = Leer.Cadena("Introduzca el e-Mail:", true,@"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$")!,
                 Telefono = Leer.Cadena("Introduzca el teléfono:", true)!
             };
@@ -412,7 +412,7 @@ public class CentroServicio
             {
                 Nif = Leer.Cadena("NIF .......: ", true)!,
                 Nombre = Leer.Cadena("Nombre ....: ", true)!,
-                Direccíon = Leer.Cadena("Dirección .: ", true)!,
+                Direccion = Leer.Cadena("Dirección .: ", true)!,
                 Email = Leer.Cadena("e-Mail ....: ", true)!,
                 Telefono = Leer.Cadena("Telefono ..: ", true)!,
                 CentroId = cicloFormativo.CentroId,

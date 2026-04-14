@@ -54,7 +54,7 @@ public static class Extensiones
                 if (modulo.ProfesorNif != null)
                 {
                     var profesor = profesorRepository.ObtenerProfesorPorNif(modulo.ProfesorNif);
-                    System.Console.WriteLine($"PROFESOR : {profesor.Nombre}");
+                    if (profesor != null) System.Console.WriteLine($"PROFESOR : {profesor.Nombre}");
                 }
                 else
                 {
@@ -105,7 +105,7 @@ public static class Extensiones
                 System.Console.WriteLine($"NIF ,,,,,,: {alumno.Nif}");
                 System.Console.WriteLine($"NOMBRE  ..: {alumno.Nombre}");
                 System.Console.WriteLine($"EMAIL ....: {alumno.Email}");
-                System.Console.WriteLine($"DIRECCION : {alumno.Direccíon}");
+                System.Console.WriteLine($"DIRECCION : {alumno.Direccion}");
                 System.Console.WriteLine(new string('-', 102));
             }
 
